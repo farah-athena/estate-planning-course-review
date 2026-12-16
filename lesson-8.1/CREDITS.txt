@@ -1,0 +1,41 @@
+Lesson 8.1 - Lawsuits in America: What to Know - media credits
+
+Original lesson images (Creditor Academy lesson 8.1):
+- orig-banner-mansion.jpg (story scene 2 inset), orig-courthouse.jpg (labeled-graphic hotspots), orig-gavel.jpg (reality check)
+
+Photos - Pexels License (free for commercial use, no attribution required), downloaded and stored locally:
+- kayla-reading.jpg          https://www.pexels.com/photo/9841336/
+- kayla-wondering.jpg        https://www.pexels.com/photo/28861503/
+- tab-papers-served.jpg      https://www.pexels.com/photo/7841479/
+- tab-costly-money.jpg       https://www.pexels.com/photo/6694569/
+- tab-trust-title.jpg        https://www.pexels.com/photo/8730964/
+- attorney-review.jpg        https://www.pexels.com/photo/7731328/
+- wtk-courthouse-steps.jpg   https://www.pexels.com/photo/5673501/
+- wtk-judge.jpg              https://www.pexels.com/photo/34817075/
+- wtk-trustee.jpg            https://www.pexels.com/photo/8428078/
+- wtk-trust-signing.jpg      https://www.pexels.com/photo/7433899/
+- plan-scales.jpg            https://www.pexels.com/photo/6077961/
+- safer-insurance.jpg        https://www.pexels.com/photo/10341357/
+- safer-records.jpg          https://www.pexels.com/photo/357514/
+- quiz-judge.jpg             https://www.pexels.com/photo/34817076/
+- check-deadline.jpg         https://www.pexels.com/photo/7580856/
+- check-copies.jpg           https://www.pexels.com/photo/3791246/
+- takeaways-courtroom.jpg    https://www.pexels.com/photo/37726665/
+- steps-writing.jpg          https://www.pexels.com/photo/6588930/
+- kc-attorney.jpg            https://www.pexels.com/photo/8112164/
+
+Videos - Pexels License; trimmed, muted, re-encoded 1280x720 H.264:
+- hero-courthouse.mp4        https://www.pexels.com/video/28122932/
+- court-papers.mp4           https://www.pexels.com/video/8061377/
+- attorney-reading.mp4       https://www.pexels.com/video/7841633/
+- courthouse-facade.mp4      https://www.pexels.com/video/7316628/
+
+Fonts: Fraunces and DM Sans (SIL Open Font License).
+Narration: neural text-to-speech (en-US-AvaNeural, conversational style) reading the lesson text.
+
+Illustrated characters and background (sample v3, December 2026)
+- Grace (guide) poses: assets/img/guide_wave.webp, guide_point.webp, guide_explain.webp, guide_face.webp
+- Kayla (story character) poses: assets/img/kayla_worried.webp, kayla_think.webp, kayla_calm.webp, kayla_face.webp
+- Living-room background: assets/img/bg_story.webp
+  AI-generated for this course (flat-vector style on a green screen, background removed). Stored locally, not hotlinked.
+Fonts: Poppins (SIL Open Font License), Fraunces (SIL Open Font License), stored in assets/fonts.
