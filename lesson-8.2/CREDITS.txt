@@ -1,0 +1,34 @@
+Lesson 8.2 - The 'Buddy Sues You First' Plan: Do Not Use It - media credits
+
+Original lesson image (Creditor Academy):
+- orig-gavel.jpg (side by side, "What Creditor Academy teaches")
+
+Photos - Pexels License (free for commercial use, no attribution required), downloaded and stored locally:
+- banner-wine-glasses.jpg    https://www.pexels.com/photo/33166888/
+- tab-thin-ice.jpg           https://www.pexels.com/photo/11636898/
+- tab-handshake.jpg          https://www.pexels.com/photo/33175650/
+- hs-frozen-lake.jpg         https://www.pexels.com/photo/35767213/
+- kp-court-papers.jpg        https://www.pexels.com/photo/7876037/
+- plan-toast.jpg             https://www.pexels.com/photo/7568989/
+- teach-torn-page.jpg        https://www.pexels.com/photo/6672297/
+- wtk-line.jpg               https://www.pexels.com/photo/3848898/
+- wtk-bills.jpg              https://www.pexels.com/photo/7735796/
+- wtk-lawyer.jpg             https://www.pexels.com/photo/7876197/
+- rc-dominoes.jpg            https://www.pexels.com/photo/8102734/
+- check-notebook.jpg         https://www.pexels.com/photo/37860169/
+- check-review.jpg           https://www.pexels.com/photo/7433874/
+Reused from lesson 8.1 (Pexels): kayla-reading.jpg, kayla-wondering.jpg, wtk-judge.jpg, quiz-judge.jpg,
+takeaways-courtroom.jpg, steps-writing.jpg, kc-attorney.jpg
+
+Videos - Pexels License (reused from lesson 8.1); trimmed, muted, re-encoded 1280x720 H.264:
+- hero-courthouse.mp4        https://www.pexels.com/video/28122932/
+- court-papers.mp4           https://www.pexels.com/video/8061377/
+- attorney-reading.mp4       https://www.pexels.com/video/7841633/
+- courthouse-facade.mp4      https://www.pexels.com/video/7316628/
+
+External link (not embedded): LawShelf, "Protection of Creditors: The Rules of Fraudulent Conveyances",
+https://www.youtube.com/watch?v=lf3qUpJlkFw (optional, opens in a new tab from screen 4).
+
+Fonts: Fraunces and DM Sans (SIL Open Font License).
+Narration: neural text-to-speech (en-US-AvaNeural) reading the lesson text.
+Illustrated characters Grace and Kayla and the living-room background: AI-generated for this course (same set as lesson 8.1).
